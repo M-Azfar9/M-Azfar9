@@ -1,989 +1,285 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 1200 280"
-     width="1200"
-     height="280"
-     role="img"
-     aria-label="Muhammad Azfar, AI Engineer building agentic systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Muhammad Azfar — AI Engineer building agentic systems">
 
   <defs>
-
-    <!-- ===================================================== -->
-    <!-- BACKGROUND -->
-    <!-- ===================================================== -->
-
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070A12"/>
-      <stop offset="52%" stop-color="#0C1020"/>
-      <stop offset="100%" stop-color="#171231"/>
-    </linearGradient>
-
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#8B7CFF"/>
-      <stop offset="48%" stop-color="#5FE8D5"/>
-      <stop offset="100%" stop-color="#2DE1C2"/>
-    </linearGradient>
-
-    <linearGradient id="nameGradient" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="42%" stop-color="#E4E1FF"/>
-      <stop offset="100%" stop-color="#7FFFEA"/>
-    </linearGradient>
-
-    <linearGradient id="graphGradient" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#8B7CFF"/>
-      <stop offset="100%" stop-color="#2DE1C2"/>
-    </linearGradient>
-
-    <radialGradient id="purpleGlow" cx="88%" cy="15%" r="65%">
-      <stop offset="0%" stop-color="#7566FF" stop-opacity="0.30"/>
-      <stop offset="48%" stop-color="#7566FF" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#7566FF" stop-opacity="0"/>
+    
+    
+    
+    <radialGradient id="graphMistIndigo" cx="72%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="tealGlow" cx="82%" cy="90%" r="55%">
-      <stop offset="0%" stop-color="#2DE1C2" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#2DE1C2" stop-opacity="0"/>
+    <radialGradient id="graphMistTeal" cx="88%" cy="84%" r="44%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0" />
     </radialGradient>
 
-    <!-- ===================================================== -->
-    <!-- FILTERS -->
-    <!-- ===================================================== -->
+    <linearGradient id="nameInk" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#0C0F16" />
+      <stop offset="100%" stop-color="#252C3D" />
+    </linearGradient>
 
-    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+
+    <linearGradient id="dividerFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0" />
+      <stop offset="50%" stop-color="#CBD5E1" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="loopStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.48" />
+      <stop offset="50%" stop-color="#0D9488" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.48" />
+    </linearGradient>
+
+    <linearGradient id="coreSurface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141926" />
+      <stop offset="100%" stop-color="#0B0F1A" />
+    </linearGradient>
+
+    
+    
+    
+    <pattern id="squareGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      
+      <path d="M 20 0 L 20 40 M 0 20 L 40 20" fill="none" stroke="#0F172A" stroke-opacity="0.025" stroke-width="0.75" />
+      
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.07" stroke-width="1" />
+      
+      <circle cx="0" cy="0" r="1.1" fill="#64748B" opacity="0.22" />
+    </pattern>
+
+    
+    <radialGradient id="gridEdgeMask" cx="54%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="76%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.42" />
+    </radialGradient>
+
+    <mask id="gridVignette">
+      <rect width="1200" height="280" fill="url(#gridEdgeMask)" />
+    </mask>
+
+    
+    
+    
+    <filter id="cardShadow" x="-15%" y="-25%" width="130%" height="175%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.07" />
     </filter>
 
-    <filter id="strongGlow" x="-150%" y="-150%" width="400%" height="400%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="coreShadow" x="-20%" y="-30%" width="140%" height="185%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.22" />
     </filter>
 
-    <filter id="nameGlow" x="-20%" y="-50%" width="140%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="pillShadow" x="-15%" y="-30%" width="130%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.06" />
     </filter>
-
-    <!-- ===================================================== -->
-    <!-- NAME TYPING CLIP -->
-    <!-- ===================================================== -->
-
-    <clipPath id="nameClip">
-      <rect x="62" y="120" width="0" height="70">
-        <animate
-          attributeName="width"
-          from="0"
-          to="545"
-          dur="2.2s"
-          begin="0.45s"
-          fill="freeze"/>
-      </rect>
-    </clipPath>
-
-    <!-- ===================================================== -->
-    <!-- GRAPH CLIP -->
-    <!-- ===================================================== -->
-
-    <clipPath id="graphClip">
-      <rect x="700" y="30" width="460" height="230"/>
-    </clipPath>
-
   </defs>
 
+  
+  
+  
+  <rect width="1200" height="280" rx="16" fill="#F2F2F2" />
+  <rect width="1200" height="280" rx="16" fill="url(#graphMistIndigo)" />
+  <rect width="1200" height="280" rx="16" fill="url(#graphMistTeal)" />
+  <rect width="1200" height="280" rx="16" fill="url(#squareGrid)" mask="url(#gridVignette)" />
 
-  <!-- ========================================================= -->
-  <!-- BACKGROUND -->
-  <!-- ========================================================= -->
-
-  <rect
-    width="1200"
-    height="280"
-    rx="20"
-    fill="url(#bg)"
-  />
-
-  <rect
-    width="1200"
-    height="280"
-    rx="20"
-    fill="url(#purpleGlow)"
-  />
-
-  <rect
-    width="1200"
-    height="280"
-    rx="20"
-    fill="url(#tealGlow)"
-  />
-
-  <!-- border -->
-
-  <rect
-    x="1"
-    y="1"
-    width="1198"
-    height="278"
-    rx="19"
-    fill="none"
-    stroke="url(#accent)"
-    stroke-opacity="0.30"
-  />
-
-
-  <!-- ========================================================= -->
-  <!-- DECORATIVE GRID -->
-  <!-- ========================================================= -->
-
-  <g opacity="0.045"
-     stroke="#FFFFFF"
-     stroke-width="1">
-
-    <path d="M0 40H1200"/>
-    <path d="M0 80H1200"/>
-    <path d="M0 120H1200"/>
-    <path d="M0 160H1200"/>
-    <path d="M0 200H1200"/>
-    <path d="M0 240H1200"/>
-
-    <path d="M80 0V280"/>
-    <path d="M160 0V280"/>
-    <path d="M240 0V280"/>
-    <path d="M320 0V280"/>
-    <path d="M400 0V280"/>
-    <path d="M480 0V280"/>
-    <path d="M560 0V280"/>
-    <path d="M640 0V280"/>
-    <path d="M720 0V280"/>
-    <path d="M800 0V280"/>
-    <path d="M880 0V280"/>
-    <path d="M960 0V280"/>
-    <path d="M1040 0V280"/>
-    <path d="M1120 0V280"/>
-
+  
+  <g fill="#FFFFFF" opacity="0.38">
+    <rect x="640" y="40" width="40" height="40" />
+    <rect x="1040" y="160" width="40" height="40" />
+    <rect x="440" y="200" width="40" height="40" />
+  </g>
+  <g fill="#4F46E5" opacity="0.03">
+    <rect x="800" y="80" width="40" height="40" />
+    <rect x="1080" y="40" width="40" height="40" />
+  </g>
+  <g fill="#0D9488" opacity="0.035">
+    <rect x="960" y="160" width="40" height="40" />
   </g>
 
+  
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="15.25" fill="none" stroke="#DCDDE3" stroke-width="1.2" />
 
-  <!-- ========================================================= -->
-  <!-- TERMINAL HEADER -->
-  <!-- ========================================================= -->
+  
+  
+  
+  <text x="64" y="68" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="700" letter-spacing="2.4" fill="#0D9488">AI ENGINEER<tspan fill="#A1A8B8" letter-spacing="1">  /  </tspan><tspan fill="#4F46E5">AGENTIC SYSTEMS</tspan></text>
 
-  <g font-family="'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace">
+  <text x="64" y="132" font-family="-apple-system,BlinkMacSystemFont,&#39;Segoe UI&#39;,Inter,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-1.6" fill="url(#nameInk)">Muhammad Azfar</text>
 
-    <text
-      x="64"
-      y="62"
-      font-size="14"
-      fill="#66708F">
-      ~/portfolio
-    </text>
+  <rect x="64" y="150" width="58" height="3.2" rx="1.6" fill="url(#accentRule)" />
 
-    <text
-      x="160"
-      y="62"
-      font-size="14"
-      fill="#2DE1C2">
-      $ whoami
-    </text>
+  <text x="64" y="188" font-family="-apple-system,BlinkMacSystemFont,&#39;Segoe UI&#39;,Inter,Helvetica,Arial,sans-serif" font-size="18.5" font-weight="400" fill="#586070">Building systems that <tspan fill="#111318" font-weight="600">reason</tspan>, <tspan fill="#111318" font-weight="600">act</tspan>, <tspan fill="#111318" font-weight="600">fail</tspan>, <tspan fill="#0D9488" font-weight="600">recover</tspan>.</text>
 
-    <text
-      x="232"
-      y="62"
-      font-size="14"
-      fill="#AAB2D0">
-      Muhammad Azfar
-    </text>
+  <g transform="translate(64, 214)">
+    <rect width="156" height="28" rx="14" fill="#FFFFFF" stroke="#E1E4EC" stroke-width="1" filter="url(#pillShadow)" />
+    <circle cx="17" cy="14" r="5" fill="#10B981" opacity="0.25">
+      <animate attributeName="r" values="3.5;7.5;3.5" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.45;0;0.45" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="17" cy="14" r="3.2" fill="#10B981" />
+    <text x="30" y="17.8" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#334155">SYSTEMS ONLINE</text>
+  </g>
 
-    <rect
-      x="357"
-      y="48"
-      width="7"
-      height="17"
-      rx="1"
-      fill="#2DE1C2">
+  
+  <line x1="564" y1="42" x2="564" y2="238" stroke="url(#dividerFade)" stroke-width="1" />
 
-      <animate
-        attributeName="opacity"
-        values="1;0;1"
-        dur="1s"
-        repeatCount="indefinite"/>
+  
+  
+  
 
+  
+  <g stroke="#CBD5E1" stroke-width="1" opacity="0.85">
+    <path d="M598 40 H606 M602 36 V44" />
+    <path d="M1146 40 H1154 M1150 36 V44" />
+    <path d="M598 240 H606 M602 236 V244" />
+    <path d="M1146 240 H1154 M1150 236 V244" />
+  </g>
+
+  
+  <path d="M720 74 L1032 74 A66 66 0 0 1 1032 206 L720 206 A66 66 0 0 1 720 74 Z" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2 6" />
+
+  
+  <line x1="600" y1="140" x2="644" y2="140" stroke="#94A3B8" stroke-width="1.4" />
+  <line x1="1108" y1="140" x2="1152" y2="140" stroke="#0D9488" stroke-width="1.4" stroke-opacity="0.7" />
+
+  
+  <path d="M720 64 L1032 64 A76 76 0 0 1 1032 216 L720 216 A76 76 0 0 1 720 64 Z" fill="none" stroke="url(#loopStroke)" stroke-width="1.8" />
+
+  
+  <path d="M720 64 L1032 64 A76 76 0 0 1 1032 216 L720 216 A76 76 0 0 1 720 64 Z" fill="none" stroke="#4F46E5" stroke-width="1.6" stroke-opacity="0.22" stroke-dasharray="6 18">
+    <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="2.6s" repeatCount="indefinite" />
+  </path>
+
+  
+  <g stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="2 3">
+    <line x1="876" y1="64" x2="876" y2="111" />
+    <line x1="876" y1="169" x2="876" y2="216" />
+  </g>
+  <circle cx="876" cy="64" r="3" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5" />
+  <circle cx="876" cy="216" r="3" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5" />
+
+  
+  <circle cx="644" cy="140" r="3.2" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.6" />
+  <circle cx="1108" cy="140" r="3.2" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6" />
+
+  
+  <path d="M895 60.5 L899.5 64 L895 67.5" fill="none" stroke="#4F46E5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M857 212.5 L852.5 216 L857 219.5" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  
+  
+  <g>
+    <circle r="7" fill="#4F46E5" opacity="0.16" />
+    <circle r="3.4" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.3" />
+    <animateMotion dur="6s" repeatCount="indefinite" path="M720 64 L1032 64 A76 76 0 0 1 1032 216 L720 216 A76 76 0 0 1 720 64 Z" />
+  </g>
+
+  <g>
+    <circle r="7" fill="#0D9488" opacity="0.18" />
+    <circle r="3.4" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.3" />
+    <animateMotion dur="6s" begin="-3s" repeatCount="indefinite" path="M720 64 L1032 64 A76 76 0 0 1 1032 216 L720 216 A76 76 0 0 1 720 64 Z" />
+  </g>
+
+  <circle r="2.4" fill="#4F46E5">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M600 140 L644 140" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle r="2.4" fill="#0D9488">
+    <animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite" path="M1108 140 L1152 140" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="2.2s" begin="1.1s" repeatCount="indefinite" />
+  </circle>
+
+  
+  
+  
+  <g font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="700" letter-spacing="1.4" text-anchor="middle">
+    <circle cx="600" cy="140" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5" />
+    <text x="600" y="126" fill="#64748B">IN</text>
+
+    <circle cx="1152" cy="140" r="4.5" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6" />
+    <circle cx="1152" cy="140" r="1.8" fill="#0D9488" />
+    <text x="1152" y="126" fill="#0D9488">OUT</text>
+  </g>
+
+  
+  
+  
+
+  
+  <g transform="translate(722, 46)">
+    <rect width="112" height="36" rx="10" fill="#FFFFFF" stroke="#DDE2EC" stroke-width="1" filter="url(#cardShadow)" />
+    <rect x="7" y="7" width="22" height="22" rx="6" fill="#EEF2FF" />
+    <path d="M18 12.8 L19.5 16.5 L23.2 18 L19.5 19.5 L18 23.2 L16.5 19.5 L12.8 18 L16.5 16.5 Z" fill="#4F46E5" />
+    <text x="36" y="15.5" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,monospace" font-size="7.5" font-weight="700" letter-spacing="1" fill="#94A3B8">01</text>
+    <text x="36" y="27" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,monospace" font-size="10.2" font-weight="700" letter-spacing="1.1" fill="#0F172A">REASON</text>
+    <circle cx="102" cy="11" r="2.1" fill="#4F46E5">
+      <animate attributeName="opacity" values="1;0.25;0.25;0.25;1" keyTimes="0;0.25;0.5;0.75;1" dur="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g transform="translate(918, 46)">
+    <rect width="112" height="36" rx="10" fill="#FFFFFF" stroke="#DDE2EC" stroke-width="1" filter="url(#cardShadow)" />
+    <rect x="7" y="7" width="22" height="22" rx="6" fill="#F0FDFA" />
+    <path d="M13.5 15 L16.8 18 L13.5 21 M18.2 21 L22.2 21" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="36" y="15.5" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,monospace" font-size="7.5" font-weight="700" letter-spacing="1" fill="#94A3B8">02</text>
+    <text x="36" y="27" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,monospace" font-size="10.2" font-weight="700" letter-spacing="1.1" fill="#0F172A">ACT</text>
+    <circle cx="102" cy="11" r="2.1" fill="#0D9488">
+      <animate attributeName="opacity" values="0.25;1;0.25;0.25;0.25" keyTimes="0;0.22;0.45;0.75;1" dur="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g transform="translate(918, 198)">
+    <rect width="112" height="36" rx="10" fill="#FFFFFF" stroke="#DDE2EC" stroke-width="1" filter="url(#cardShadow)" />
+    <rect x="7" y="7" width="22" height="22" rx="6" fill="#FFFBEB" />
+    <path d="M12.5 18 L15 18 L16.5 14.5 L19.2 21.5 L20.8 18 L23.5 18" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="36" y="15.5" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,monospace" font-size="7.5" font-weight="700" letter-spacing="1" fill="#94A3B8">03</text>
+    <text x="36" y="27" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,monospace" font-size="10.2" font-weight="700" letter-spacing="1.1" fill="#0F172A">VERIFY</text>
+    <circle cx="102" cy="11" r="2.1" fill="#D97706">
+      <animate attributeName="opacity" values="0.25;0.25;1;0.25;0.25" keyTimes="0;0.35;0.55;0.78;1" dur="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g transform="translate(722, 198)">
+    <rect width="112" height="36" rx="10" fill="#FFFFFF" stroke="#DDE2EC" stroke-width="1" filter="url(#cardShadow)" />
+    <rect x="7" y="7" width="22" height="22" rx="6" fill="#F5F3FF" />
+    <path d="M22.2 18.2 A4.2 4.2 0 1 1 20.8 14.8 M20.8 12.6 L21.2 15.2 L18.5 15.1" fill="none" stroke="#6366F1" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="36" y="15.5" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,monospace" font-size="7.5" font-weight="700" letter-spacing="1" fill="#94A3B8">04</text>
+    <text x="36" y="27" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,monospace" font-size="10.2" font-weight="700" letter-spacing="1.1" fill="#0F172A">RECOVER</text>
+    <circle cx="102" cy="11" r="2.1" fill="#6366F1">
+      <animate attributeName="opacity" values="0.25;0.25;0.25;1;0.25" keyTimes="0;0.45;0.65;0.8;1" dur="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  
+  
+  <g>
+    <rect x="803" y="111" width="146" height="58" rx="29" fill="none" stroke="#0D9488" stroke-opacity="0.32" stroke-width="1.1" stroke-dasharray="4 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="4s" repeatCount="indefinite" />
     </rect>
 
+    <rect x="810" y="118" width="132" height="44" rx="22" fill="url(#coreSurface)" stroke="#27314A" stroke-width="1" filter="url(#coreShadow)" />
+
+    <circle cx="831" cy="140" r="8" fill="#2DD4BF" opacity="0.14">
+      <animate attributeName="r" values="7;10;7" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.18;0.06;0.18" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <path d="M831 133.5 L833 138 L837.5 140 L833 142 L831 146.5 L829 142 L824.5 140 L829 138 Z" fill="#2DD4BF" />
+    <circle cx="831" cy="140" r="1.4" fill="#FFFFFF" />
+
+    <text x="847" y="143.5" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">AGENT CORE</text>
   </g>
 
-
-  <!-- ========================================================= -->
-  <!-- ROLE -->
-  <!-- ========================================================= -->
-
-  <text
-    x="64"
-    y="105"
-    font-family="'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace"
-    font-size="14"
-    font-weight="600"
-    letter-spacing="2.8"
-    fill="#2DE1C2">
-
-    AI ENGINEER
-
-    <tspan fill="#626B89"> / </tspan>
-
-    <tspan fill="#8B7CFF">
-      AGENTIC SYSTEMS
-    </tspan>
-
-  </text>
-
-
-  <!-- ========================================================= -->
-  <!-- NAME GLOW -->
-  <!-- ========================================================= -->
-
-  <text
-    x="64"
-    y="174"
-    font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif"
-    font-size="58"
-    font-weight="800"
-    letter-spacing="-1.5"
-    fill="#6C63FF"
-    opacity="0.17"
-    filter="url(#nameGlow)">
-    Muhammad Azfar
-  </text>
-
-
-  <!-- ========================================================= -->
-  <!-- TYPING NAME -->
-  <!-- ========================================================= -->
-
-  <g clip-path="url(#nameClip)">
-
-    <text
-      x="64"
-      y="174"
-      font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif"
-      font-size="58"
-      font-weight="800"
-      letter-spacing="-1.5"
-      fill="url(#nameGradient)">
-      Muhammad Azfar
-    </text>
-
-  </g>
-
-
-  <!-- ========================================================= -->
-  <!-- TYPING CURSOR -->
-  <!-- ========================================================= -->
-
-  <rect
-    x="64"
-    y="128"
-    width="4"
-    height="52"
-    rx="1"
-    fill="#2DE1C2">
-
-    <animate
-      attributeName="x"
-      from="64"
-      to="585"
-      dur="2.2s"
-      begin="0.45s"
-      fill="freeze"/>
-
-    <animate
-      attributeName="opacity"
-      values="0;1"
-      dur="0.15s"
-      begin="0.45s"
-      fill="freeze"/>
-
-    <animate
-      attributeName="opacity"
-      values="1;0;1"
-      dur="0.8s"
-      begin="2.8s"
-      repeatCount="indefinite"/>
-
-  </rect>
-
-
-  <!-- ========================================================= -->
-  <!-- DESCRIPTION -->
-  <!-- ========================================================= -->
-
-  <text
-    x="66"
-    y="214"
-    font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif"
-    font-size="19"
-    fill="#9AA3C7">
-
-    Building systems that
-
-    <tspan fill="#D9DDF0">reason</tspan>,
-
-    <tspan fill="#D9DDF0">act</tspan>,
-
-    <tspan fill="#D9DDF0">fail</tspan>,
-
-    <tspan fill="#2DE1C2">recover</tspan>.
-
-  </text>
-
-
-  <!-- ========================================================= -->
-  <!-- SYSTEM STATUS -->
-  <!-- ========================================================= -->
-
-  <g
-    transform="translate(65 248)"
-    font-family="'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace">
-
-    <circle
-      cx="5"
-      cy="-4"
-      r="4"
-      fill="#2DE1C2">
-
-      <animate
-        attributeName="r"
-        values="4;5;4"
-        dur="1.4s"
-        repeatCount="indefinite"/>
-
-      <animate
-        attributeName="opacity"
-        values="1;0.35;1"
-        dur="1.4s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-    <text
-      x="17"
-      y="0"
-      font-size="12"
-      fill="#697390">
-      SYSTEMS ONLINE
-    </text>
-
-  </g>
-
-
-  <!-- ========================================================= -->
-  <!-- AGENTIC SYSTEM GRAPH -->
-  <!-- ========================================================= -->
-
-  <g clip-path="url(#graphClip)">
-
-    <!-- graph ambient glow -->
-
-    <circle
-      cx="940"
-      cy="145"
-      r="115"
-      fill="#7566FF"
-      opacity="0.035">
-
-      <animate
-        attributeName="r"
-        values="105;125;105"
-        dur="5s"
-        repeatCount="indefinite"/>
-
-      <animate
-        attributeName="opacity"
-        values="0.025;0.055;0.025"
-        dur="5s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-
-    <!-- ===================================================== -->
-    <!-- STATIC CONNECTIONS -->
-    <!-- ===================================================== -->
-
-    <g
-      fill="none"
-      stroke="url(#graphGradient)"
-      stroke-width="1.4"
-      stroke-linecap="round">
-
-      <!-- root -> agents -->
-
-      <path
-        d="M748 140 L850 75"
-        opacity="0.58"/>
-
-      <path
-        d="M748 140 L850 205"
-        opacity="0.58"/>
-
-
-      <!-- agents -> orchestrator -->
-
-      <path
-        d="M860 75 L962 140"
-        opacity="0.62"/>
-
-      <path
-        d="M860 205 L962 140"
-        opacity="0.62"/>
-
-
-      <!-- orchestrator -> outputs -->
-
-      <path
-        d="M978 140 L1085 88"
-        opacity="0.68"/>
-
-      <path
-        d="M978 140 L1085 192"
-        opacity="0.68"/>
-
-    </g>
-
-
-    <!-- ===================================================== -->
-    <!-- ANIMATED CONNECTION PULSES -->
-    <!-- ===================================================== -->
-
-    <g
-      fill="none"
-      stroke="#2DE1C2"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-dasharray="3 14">
-
-      <path
-        d="M748 140 L850 75"
-        stroke-dashoffset="0">
-
-        <animate
-          attributeName="stroke-dashoffset"
-          from="0"
-          to="-34"
-          dur="1.5s"
-          repeatCount="indefinite"/>
-
-      </path>
-
-      <path
-        d="M748 140 L850 205">
-
-        <animate
-          attributeName="stroke-dashoffset"
-          from="0"
-          to="-34"
-          dur="1.8s"
-          repeatCount="indefinite"/>
-
-      </path>
-
-      <path
-        d="M860 75 L962 140">
-
-        <animate
-          attributeName="stroke-dashoffset"
-          from="0"
-          to="-34"
-          dur="1.3s"
-          repeatCount="indefinite"/>
-
-      </path>
-
-      <path
-        d="M860 205 L962 140">
-
-        <animate
-          attributeName="stroke-dashoffset"
-          from="0"
-          to="-34"
-          dur="1.6s"
-          repeatCount="indefinite"/>
-
-      </path>
-
-      <path
-        d="M978 140 L1085 88">
-
-        <animate
-          attributeName="stroke-dashoffset"
-          from="0"
-          to="-34"
-          dur="1.4s"
-          repeatCount="indefinite"/>
-
-      </path>
-
-      <path
-        d="M978 140 L1085 192">
-
-        <animate
-          attributeName="stroke-dashoffset"
-          from="0"
-          to="-34"
-          dur="1.7s"
-          repeatCount="indefinite"/>
-
-      </path>
-
-    </g>
-
-
-    <!-- ===================================================== -->
-    <!-- FEEDBACK LOOP -->
-    <!-- ===================================================== -->
-
-    <path
-      d="M1085 192
-         C1120 232 1095 258 995 258
-         C875 258 748 230 748 153"
-      fill="none"
-      stroke="#8B7CFF"
-      stroke-width="1.4"
-      stroke-dasharray="5 8"
-      opacity="0.65">
-
-      <animate
-        attributeName="stroke-dashoffset"
-        from="0"
-        to="-52"
-        dur="2s"
-        repeatCount="indefinite"/>
-
-    </path>
-
-
-    <!-- ===================================================== -->
-    <!-- FEEDBACK LOOP HIGHLIGHT -->
-    <!-- ===================================================== -->
-
-    <path
-      d="M1085 192
-         C1120 232 1095 258 995 258
-         C875 258 748 230 748 153"
-      fill="none"
-      stroke="#2DE1C2"
-      stroke-width="2"
-      stroke-dasharray="2 28"
-      stroke-linecap="round">
-
-      <animate
-        attributeName="stroke-dashoffset"
-        from="0"
-        to="-60"
-        dur="2.2s"
-        repeatCount="indefinite"/>
-
-    </path>
-
-
-    <!-- ===================================================== -->
-    <!-- ROOT NODE -->
-    <!-- ===================================================== -->
-
-    <circle
-      cx="748"
-      cy="140"
-      r="13"
-      fill="#090D18"
-      stroke="#8B7CFF"
-      stroke-width="1.8"/>
-
-    <circle
-      cx="748"
-      cy="140"
-      r="4"
-      fill="#8B7CFF"
-      filter="url(#softGlow)">
-
-      <animate
-        attributeName="r"
-        values="4;7;4"
-        dur="1.8s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-
-    <!-- ===================================================== -->
-    <!-- UPPER AGENT -->
-    <!-- ===================================================== -->
-
-    <circle
-      cx="855"
-      cy="72"
-      r="10"
-      fill="#090D18"
-      stroke="#8B7CFF"
-      stroke-width="1.8"/>
-
-    <circle
-      cx="855"
-      cy="72"
-      r="3"
-      fill="#8B7CFF">
-
-      <animate
-        attributeName="opacity"
-        values="0.4;1;0.4"
-        dur="1.6s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-
-    <!-- ===================================================== -->
-    <!-- LOWER AGENT -->
-    <!-- ===================================================== -->
-
-    <circle
-      cx="855"
-      cy="208"
-      r="10"
-      fill="#090D18"
-      stroke="#8B7CFF"
-      stroke-width="1.8"/>
-
-    <circle
-      cx="855"
-      cy="208"
-      r="3"
-      fill="#8B7CFF">
-
-      <animate
-        attributeName="opacity"
-        values="1;0.35;1"
-        dur="1.9s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-
-    <!-- ===================================================== -->
-    <!-- CENTRAL ORCHESTRATOR -->
-    <!-- ===================================================== -->
-
-    <circle
-      cx="970"
-      cy="140"
-      r="18"
-      fill="#2DE1C2"
-      opacity="0.08">
-
-      <animate
-        attributeName="r"
-        values="16;24;16"
-        dur="2.2s"
-        repeatCount="indefinite"/>
-
-      <animate
-        attributeName="opacity"
-        values="0.04;0.12;0.04"
-        dur="2.2s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-    <circle
-      cx="970"
-      cy="140"
-      r="11"
-      fill="#07131A"
-      stroke="#2DE1C2"
-      stroke-width="2"
-      filter="url(#softGlow)"/>
-
-    <circle
-      cx="970"
-      cy="140"
-      r="4"
-      fill="#2DE1C2">
-
-      <animate
-        attributeName="r"
-        values="4;6;4"
-        dur="1.2s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-
-    <!-- ===================================================== -->
-    <!-- OUTPUT NODES -->
-    <!-- ===================================================== -->
-
-    <circle
-      cx="1090"
-      cy="88"
-      r="10"
-      fill="#090D18"
-      stroke="#2DE1C2"
-      stroke-width="1.8"/>
-
-    <circle
-      cx="1090"
-      cy="192"
-      r="10"
-      fill="#090D18"
-      stroke="#2DE1C2"
-      stroke-width="1.8"/>
-
-
-    <!-- ===================================================== -->
-    <!-- DATA PACKET 1 -->
-    <!-- ===================================================== -->
-
-    <circle
-      r="3.5"
-      fill="#FFFFFF"
-      filter="url(#softGlow)">
-
-      <animateMotion
-        dur="3.8s"
-        repeatCount="indefinite"
-        path="M748 140 L855 72 L970 140 L1090 88"/>
-
-    </circle>
-
-
-    <!-- ===================================================== -->
-    <!-- DATA PACKET 2 -->
-    <!-- ===================================================== -->
-
-    <circle
-      r="3"
-      fill="#2DE1C2"
-      filter="url(#softGlow)">
-
-      <animateMotion
-        dur="4.2s"
-        begin="1s"
-        repeatCount="indefinite"
-        path="M748 140 L855 208 L970 140 L1090 192"/>
-
-    </circle>
-
-
-    <!-- ===================================================== -->
-    <!-- DATA PACKET 3 / FEEDBACK -->
-    <!-- ===================================================== -->
-
-    <circle
-      r="3"
-      fill="#8B7CFF"
-      filter="url(#softGlow)">
-
-      <animateMotion
-        dur="5.2s"
-        begin="0.8s"
-        repeatCount="indefinite"
-        path="
-          M1090 192
-          C1120 232 1095 258 995 258
-          C875 258 748 230 748 153
-        "/>
-
-    </circle>
-
-
-    <!-- ===================================================== -->
-    <!-- GRAPH PARTICLES -->
-    <!-- ===================================================== -->
-
-    <g fill="#5FE8D5">
-
-      <circle cx="805" cy="106" r="1.3">
-        <animate
-          attributeName="opacity"
-          values="0.1;0.8;0.1"
-          dur="2s"
-          repeatCount="indefinite"/>
-      </circle>
-
-      <circle cx="815" cy="177" r="1.2">
-        <animate
-          attributeName="opacity"
-          values="0.8;0.1;0.8"
-          dur="2.6s"
-          repeatCount="indefinite"/>
-      </circle>
-
-      <circle cx="920" cy="108" r="1.2">
-        <animate
-          attributeName="opacity"
-          values="0.15;0.9;0.15"
-          dur="1.8s"
-          repeatCount="indefinite"/>
-      </circle>
-
-      <circle cx="920" cy="175" r="1.2">
-        <animate
-          attributeName="opacity"
-          values="0.8;0.15;0.8"
-          dur="2.3s"
-          repeatCount="indefinite"/>
-      </circle>
-
-      <circle cx="1030" cy="110" r="1.2">
-        <animate
-          attributeName="opacity"
-          values="0.1;0.8;0.1"
-          dur="2.1s"
-          repeatCount="indefinite"/>
-      </circle>
-
-      <circle cx="1035" cy="175" r="1.2">
-        <animate
-          attributeName="opacity"
-          values="0.7;0.1;0.7"
-          dur="2.5s"
-          repeatCount="indefinite"/>
-      </circle>
-
-    </g>
-
-  </g>
-
-
-  <!-- ========================================================= -->
-  <!-- GRAPH LABELS -->
-  <!-- ========================================================= -->
-
-  <g
-    font-family="'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace"
-    font-size="9"
-    letter-spacing="1.3">
-
-    <text
-      x="725"
-      y="120"
-      fill="#596581">
-      INPUT
-    </text>
-
-    <text
-      x="835"
-      y="55"
-      fill="#596581">
-      REASON
-    </text>
-
-    <text
-      x="835"
-      y="229"
-      fill="#596581">
-      PLAN
-    </text>
-
-    <text
-      x="1002"
-      y="125"
-      fill="#2DE1C2">
-      ORCHESTRATE
-    </text>
-
-    <text
-      x="1060"
-      y="75"
-      fill="#596581">
-      ACT
-    </text>
-
-    <text
-      x="1060"
-      y="217"
-      fill="#596581">
-      RECOVER
-    </text>
-
-  </g>
-
-
-  <!-- ========================================================= -->
-  <!-- SCANNING LINE -->
-  <!-- ========================================================= -->
-
-  <rect
-    x="50"
-    y="225"
-    width="520"
-    height="1"
-    fill="url(#accent)"
-    opacity="0.30">
-
-    <animate
-      attributeName="x"
-      values="50;570;50"
-      dur="6s"
-      repeatCount="indefinite"/>
-
-  </rect>
-
-
-  <!-- ========================================================= -->
-  <!-- SMALL DECORATIVE SIGNAL -->
-  <!-- ========================================================= -->
-
-  <g opacity="0.5">
-
-    <circle
-      cx="1160"
-      cy="35"
-      r="2"
-      fill="#2DE1C2">
-
-      <animate
-        attributeName="opacity"
-        values="0.2;1;0.2"
-        dur="1.5s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-    <circle
-      cx="1170"
-      cy="35"
-      r="2"
-      fill="#8B7CFF">
-
-      <animate
-        attributeName="opacity"
-        values="1;0.2;1"
-        dur="1.8s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-    <circle
-      cx="1180"
-      cy="35"
-      r="2"
-      fill="#5FE8D5">
-
-      <animate
-        attributeName="opacity"
-        values="0.3;1;0.3"
-        dur="2.1s"
-        repeatCount="indefinite"/>
-
-    </circle>
-
-  </g>
+  <text x="876" y="259" font-family="&#39;SF Mono&#39;,&#39;JetBrains Mono&#39;,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" font-weight="600" letter-spacing="2.4" text-anchor="middle" fill="#94A3B8">AUTONOMOUS CLOSED-LOOP ARCHITECTURE</text>
 
 </svg>
